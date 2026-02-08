@@ -1,0 +1,251 @@
+:root {
+  --white: #ffffff;
+  --orange: #ff4800;
+}
+* {
+  background-color: black;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: "inter", sans-serif;
+  font-weight: 600;
+}
+.header {
+  padding-block: 33px;
+}
+.header__conatiner,
+.hero__continer,
+.features__container,
+.feature__container,
+.end__conatiner {
+  max-width: 1000px;
+  margin-inline: auto;
+}
+.header__nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header__text {
+  color: var(--orange);
+  font-size: 20 px;
+}
+.header__list {
+  display: flex;
+  gap: 20px;
+}
+u1 {
+  list-style: none;
+}
+.header__list-link {
+  font-size: 14px;
+  letter-spacing: 0px;
+  color: var(--white);
+}
+a {
+  text-decoration: none;
+}
+.header__button {
+  font-size: 20px;
+  color: var(--white);
+  padding: 19px 13px 20px 13px;
+  background: var(--orange);
+  border-radius: 30px;
+}
+.hero {
+  padding-block: 6px 100px 49px 100px;
+}
+.hero__continer {
+  position: relative;
+}
+.hero__image {
+  position: absolute;
+  top: 0;
+  width: 1000px;
+  height: 669px;
+  object-fit: cover;
+}
+.hero__text {
+  position: absolute;
+  max-width: 359px;
+  top: 530px;
+  color: var(--white);
+  mix-blend-mode: screen;
+  z-index: 2;
+}
+.hero__title {
+  font-size: 30px;
+  line-height: auto;
+  margin-top: 14px;
+}
+.hero__desc {
+  font-size: 20px;
+  line-height: auto;
+}
+.hero__button {
+  position: absolute;
+  top: 834px;
+  left: 400px;
+}
+.hero__button-text {
+  color: var(--white);
+  position: absolute;
+  top: 840px;
+  left: 430px;
+  font-size: 14px;
+}
+.feature {
+  padding-top: 47px;
+}
+.feature__container {
+  position: relative;
+}
+.feature__image-main {
+  position: absolute;
+  top: 700px;
+  right: 0px;
+  width: 589px;
+  height: 600px;
+  object-fit: cover;
+}
+.feature__content {
+  color: var(--white);
+  top: 750px;
+  max-width: 406px;
+  position: absolute;
+  left: 0px;
+}
+.feature__text {
+  font-size: 20px;
+}
+.feature__title {
+  padding-top: 37px;
+  font-size: 40px;
+}
+.feature__desc {
+  padding-top: 34px;
+  font-size: 12px;
+}
+.feature__image-one,
+.feature__image-two {
+  position: absolute;
+  left: 0px;
+  top: 1030px;
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+}
+.feature__image-two {
+  top: 1020px;
+  margin-left: 200px;
+  width: 100px;
+  height: 100px;
+}
+.feature__text-one,
+.feature__text-two {
+  color: var(--white);
+  top: 1130px;
+  max-width: 150px;
+  position: absolute;
+  left: 0px;
+}
+.feature__text-two {
+  margin-left: 220px;
+  max-width: 150px;
+  position: absolute;
+  left: 0px;
+}
+.features {
+  padding-top: 60px;
+}
+.features__container {
+  position: relative;
+}
+.features__image-main {
+  position: absolute;
+  top: 1250px;
+  left: 0px;
+  width: 513px;
+  height: 498px;
+  object-fit: cover;
+}
+.features__content {
+  color: var(--white);
+  top: 1270px;
+  max-width: 425px;
+  position: absolute;
+  right: 0px;
+}
+.features__text {
+  font-size: 20px;
+}
+.features__title {
+  padding-top: 37px;
+  font-size: 40px;
+}
+.features__desc {
+  padding-top: 34px;
+  font-size: 12px;
+}
+.features__our-one,
+.features__our-two {
+  color: var(--white);
+  font-size: 30px;
+  top: 1550px;
+  max-width: 150px;
+  position: absolute;
+  right: 100px;
+}
+.features__our-two {
+  margin-right: 200px;
+  max-width: 150px;
+  position: absolute;
+}
+.features__image-one,
+.features__image-two {
+  position: absolute;
+  top: 1600px;
+  right: 180px;
+  width: 45px;
+  height: 10px;
+  object-fit: cover;
+}
+.features__image-two {
+  margin-right: 200px;
+}
+.features__text-one,
+.features__text-two {
+  color: var(--white);
+  top: 1630px;
+  max-width: 150px;
+  position: absolute;
+  right: 80px;
+}
+.features__text-two {
+  margin-right: 200px;
+  max-width: 150px;
+  position: absolute;
+}
+.end__nav {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  align-items: center;
+  top: 1800px;
+}
+.end__text {
+  color: var(--orange);
+  font-size: 20 px;
+}
+.end__list {
+  display: flex;
+  gap: 20px;
+  position: absolute;
+  right: 400px;
+}
+.end__list-link {
+  font-size: 14px;
+  letter-spacing: 0px;
+  color: var(--white);
+}
